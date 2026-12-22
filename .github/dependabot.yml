@@ -1,0 +1,42 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/mime-db"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/asynckit"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/mime-types"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/delayed-stream"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/axios"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/follow-redirects"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/combined-stream"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/form-data"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/proxy-from-env"
+    schedule:
+      interval: "daily"
